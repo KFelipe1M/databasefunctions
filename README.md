@@ -25,6 +25,8 @@ selecione todos os registros.
 8. Liste os carros cujo ano esteja entre 2010 e 2020.
 9. Liste os carros cujo valor esteja entre 30.000 e 50.000.
 10.Mostre os carros com ano maior que 2010 ou valor maior que 80.000.
+
+
 Operadores e filtros
 11.Crie uma tabela clientes com id, nome, cidade. Insira cinco
 clientes.
@@ -49,6 +51,8 @@ Operações numéricas
 28.Liste os produtos cujo preço seja igual ao maior valor.
 29.Liste os produtos cujo preço esteja entre 50 e 100.
 30.Mostre o total (soma) dos preços dos produtos.
+
+
 Ordenações e limites
 31.Mostre os produtos ordenados por preço crescente.
 32.Mostre apenas o segundo produto mais caro.
@@ -74,6 +78,8 @@ quantidade.
 49.Mostre o total de produtos vendidos.
 50.Mostre o total de vendas (quantidade × preço) — usando JOIN com
 produtos.
+
+
 Junções (JOIN)
 51.Liste o nome do cliente e o nome do produto em cada venda.
 52.Mostre o total gasto por cada cliente.
@@ -99,6 +105,8 @@ WHERE).
 68.Liste as vendas cujo total foi superior à média de todas as vendas.
 69.Liste os produtos cujo preço é igual ao segundo maior preço.
 70.Mostre os clientes que não compraram produtos acima de 100.
+
+
 Funções de data e texto
 71.Crie uma tabela funcionarios com id, nome, salario,
 data_admissao.
@@ -111,6 +119,8 @@ data_admissao.
 78.Mostre o funcionário com maior tempo de empresa.
 79.Mostre o total da folha de pagamento.
 80.Liste os nomes dos funcionários em maiúsculas.
+
+
 Agrupamentos mais complexos
 81.Crie uma tabela departamentos e relacione-a com funcionarios.
 82.Liste o total de funcionários por departamento.
