@@ -1,9 +1,9 @@
-Some of hte SQL function/commands i made for a college activity.
-The questions of activity are separeted by enumeration.
+##Some of hte SQL function/commands i made for a college activity.
+##The questions of activity are separeted by enumeration.
 
-Questions;
+##Questions;
 
-Esta lista contempla os seguintes assuntos:
+##Esta lista contempla os seguintes assuntos:
 • filtros com WHERE
 • operadores lógicos e relacionais
 • ORDER BY, LIMIT
@@ -13,7 +13,7 @@ Esta lista contempla os seguintes assuntos:
 • junções (JOIN)
 • subconsultas e funções
 
-Tabelas simples
+#Tabelas simples
 1. Crie uma tabela carros com placa, valor e ano. Insira três carros e
 selecione todos os registros.
 2. Selecione apenas os carros com ano maior que 2015.
@@ -27,7 +27,7 @@ selecione todos os registros.
 10.Mostre os carros com ano maior que 2010 ou valor maior que 80.000.
 
 
-Operadores e filtros
+#Operadores e filtros
 11.Crie uma tabela clientes com id, nome, cidade. Insira cinco
 clientes.
 12.Selecione apenas os clientes da cidade de “São Paulo”.
@@ -53,7 +53,7 @@ Operações numéricas
 30.Mostre o total (soma) dos preços dos produtos.
 
 
-Ordenações e limites
+#Ordenações e limites
 31.Mostre os produtos ordenados por preço crescente.
 32.Mostre apenas o segundo produto mais caro.
 33.Mostre os três produtos mais baratos.
@@ -80,7 +80,7 @@ quantidade.
 produtos.
 
 
-Junções (JOIN)
+#Junções (JOIN)
 51.Liste o nome do cliente e o nome do produto em cada venda.
 52.Mostre o total gasto por cada cliente.
 53.Mostre os produtos que nunca foram vendidos (use LEFT JOIN).
@@ -107,7 +107,7 @@ WHERE).
 70.Mostre os clientes que não compraram produtos acima de 100.
 
 
-Funções de data e texto
+#Funções de data e texto
 71.Crie uma tabela funcionarios com id, nome, salario,
 data_admissao.
 72.Insira cinco funcionários.
@@ -121,7 +121,7 @@ data_admissao.
 80.Liste os nomes dos funcionários em maiúsculas.
 
 
-Agrupamentos mais complexos
+##Agrupamentos mais complexos
 81.Crie uma tabela departamentos e relacione-a com funcionarios.
 82.Liste o total de funcionários por departamento.
 83.Mostre a média salarial por departamento.
