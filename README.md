@@ -12,6 +12,7 @@ Esta lista contempla os seguintes assuntos:
 • agrupamentos (GROUP BY, HAVING)
 • junções (JOIN)
 • subconsultas e funções
+
 Tabelas simples
 1. Crie uma tabela carros com placa, valor e ano. Insira três carros e
 selecione todos os registros.
